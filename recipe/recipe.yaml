@@ -33,6 +33,7 @@ outputs:
       run:
         - python >=${{ python_min }}
         - zipp >=3.20
+        - lazy-importer >=0.1
     tests:
       - python:
           imports:
